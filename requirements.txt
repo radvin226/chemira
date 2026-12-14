@@ -1,0 +1,17 @@
+spluslib[all]
+livekit
+pyaes
+rsa
+pysocks
+aiohttp
+jdatetime
+yt-dlp
+googlesearch-tool
+requests
+selenium
+gtts>=2.5.0
+psycopg2-binary
+SpeechRecognition
+psycopg2-binary
+mysql-connector-python
+Pillow>=10.0.0
